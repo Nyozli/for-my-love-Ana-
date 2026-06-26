@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برای آنا ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Tahoma,sans-serif;
+}
+
+.box{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    width:320px;
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff2e63;
+}
+
+#text{
+    margin-top:25px;
+    font-size:28px;
+    color:#e91e63;
+    opacity:0;
+    transition:0.5s;
+}
+
+.show{
+    opacity:1 !important;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+    <h1>برای آنا 🌸</h1>
+    <button onclick="showLove()">اینجا کلیک کن ❤️</button>
+    <div id="text"></div>
+</div>
+
+<script>
+function showLove(){
+    const text=document.getElementById("text");
+    text.innerHTML="💖 دوستت دارم آنا 💖";
+    text.classList.add("show");
+}
+</script>
+
+</body>
+</html>
